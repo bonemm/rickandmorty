@@ -1,0 +1,14 @@
+# Иконки генерируются командой: dart run flutter_launcher_icons
+flutter_launcher_icons:
+  image_path: assets/branding/icon.png
+  android: true
+  min_sdk_android: 21
+  adaptive_icon_background: "#12140E"
+  adaptive_icon_foreground: assets/branding/icon_foreground.png
+  ios: true
+  remove_alpha_ios: true
+  web:
+    generate: true
+    image_path: assets/branding/icon.png
+    background_color: "#12140E"
+    theme_color: "#97CE4C"
