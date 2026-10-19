@@ -1,6 +1,10 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Нужен для загрузки данных из API в release-сборке
+         (в debug/profile Flutter добавляет его сам). -->
+    <uses-permission android:name="android.permission.INTERNET"/>
+
     <application
-        android:label="RickAndMorty"
+        android:label="Rick and Morty"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity
