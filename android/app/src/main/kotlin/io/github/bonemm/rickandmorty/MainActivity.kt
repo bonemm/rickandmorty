@@ -1,4 +1,4 @@
-package com.example.rickandmorty_test
+package io.github.bonemm.rickandmorty
 
 import io.flutter.embedding.android.FlutterActivity
 

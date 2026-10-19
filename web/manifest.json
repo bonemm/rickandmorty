@@ -1,11 +1,11 @@
 {
-    "name": "rickandmorty_test",
-    "short_name": "rickandmorty_test",
+    "name": "Rick and Morty",
+    "short_name": "Rick and Morty",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "background_color": "#12140E",
+    "theme_color": "#97CE4C",
+    "description": "Каталог персонажей «Рика и Морти»: поиск, пагинация, детали и избранное.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
